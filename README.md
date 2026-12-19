@@ -168,4 +168,5 @@ Made with ❤️ using **CodeHub Sync**
 |  |
 | ------- |
 | [adding-ones](https://github.com/kishanrajput23/GFG-Problem-Solutions/tree/main/Arrays/adding-ones) |
+| [rearrange-an-array-such-that-arri-i](https://github.com/kishanrajput23/GFG-Problem-Solutions/tree/main/Arrays/rearrange-an-array-such-that-arri-i) |
 <!---GeeksforGeeks Topics End-->
