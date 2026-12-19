@@ -160,3 +160,12 @@ This repository helps me:
 Made with ❤️ using **CodeHub Sync** 
 
 </div>
+
+<!---GeeksforGeeks Topics Start-->
+# GeeksforGeeks Topics
+
+## Arrays
+|  |
+| ------- |
+| [adding-ones](https://github.com/kishanrajput23/GFG-Problem-Solutions/tree/main/Arrays/adding-ones) |
+<!---GeeksforGeeks Topics End-->
