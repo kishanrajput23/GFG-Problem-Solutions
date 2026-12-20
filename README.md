@@ -8,7 +8,9 @@
   <a href="https://www.geeksforgeeks.org/profile/kishanrajput23">
     <img src="https://img.shields.io/badge/Platform-GeeksforGeeks-2F8D46?style=for-the-badge" alt="GFG" />
   </a>
-  <img src="https://img.shields.io/badge/Language-C++-00599C?style=for-the-badge&logo=cplusplus" alt="Language" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Automation-CodeHub%20Sync-success?style=for-the-badge" alt="Automation" />
 </p>
 
@@ -33,33 +35,35 @@ Every solution is **automatically committed** using my Chrome extension **CodeHu
 
 ## 📂 Repository Structure
 
-Problems are organized based on their **primary Data Structures & Algorithms topic**.
+Problems are organized based on their **primary Data Structures & Algorithms topic**. Every accepted solution is kept as a separate numbered file (`_1`, `_2`, …), so a new approach or language never overwrites an earlier one.
 
 ```
-Array/
+Arrays/
 │
-├── Kadane's Algorithm/
+├── leaders-in-an-array/
 │   ├── README.md
-│   └── solution.cpp
+│   └── leaders-in-an-array_1.cpp
 │
-String/
+Strings/
 │
-├── Reverse Words/
+├── reverse-a-string/
 │   ├── README.md
-│   └── solution.cpp
+│   └── reverse-a-string_1.cpp
 │
-Dynamic Programming/
+Dynamic_Programming/
 │
-├── Longest Increasing Subsequence/
+├── 0-1-knapsack-problem/
 │   ├── README.md
-│   └── solution.cpp
+│   └── 0-1-knapsack-problem_1.cpp
 │
-Graph/
+Linked_List/
 │
-└── Dijkstra Algorithm/
+└── detect-loop-in-linked-list/
     ├── README.md
-    └── solution.cpp
+    └── detect-loop-in-linked-list_1.cpp
 ```
+
+> `Solutions/` (C++, Java and Python) and a few lowercase folders such as `python-loops/` hold earlier solutions added before CodeHub Sync.
 
 Each problem directory contains:
 
@@ -85,14 +89,15 @@ Extracts:
 • Problem Title
 • Description
 • Difficulty
-• Tags
+• Topic Tags
+• Expected Time & Space Complexity
 • Accepted Code
             │
             ▼
-Creates Folder Structure
+Picks the Primary Topic Folder
             │
             ▼
-Commits & Pushes to GitHub
+One Commit per Accepted Solution
 ```
 
 No manual uploads required.
@@ -113,9 +118,9 @@ No manual uploads required.
 
 - ✅ Automatic GitHub synchronization
 - ✅ Organized topic-wise repository
-- ✅ Problem description included
+- ✅ Every distinct solution kept — nothing is overwritten
+- ✅ Problem description and expected complexity included
 - ✅ Accepted solutions only
-- ✅ Clean folder hierarchy
 - ✅ Continuous updates
 
 ---
@@ -126,7 +131,7 @@ This repository is powered by my Chrome extension:
 
 ### **CodeHub Sync**
 
-Automatically syncs accepted coding solutions from platforms like GeeksforGeeks directly to GitHub.
+Automatically syncs accepted coding solutions from platforms like **GeeksforGeeks**, **LeetCode**, and **HackerRank** directly to GitHub.
 
 👉 **Repository:** https://github.com/kishanrajput23/CodeHub-Sync
 
